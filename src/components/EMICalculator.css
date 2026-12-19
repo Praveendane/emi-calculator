@@ -1,0 +1,303 @@
+
+.page-container {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 0 7%;
+}
+
+.page-header {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e3e9f1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #172b4d;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #155eef;
+  color: white;
+  font-weight: 700;
+}
+
+.header-label,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.calculator-section {
+  max-width: 650px;
+  margin: 65px auto;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #155eef;
+}
+
+.intro h1 {
+  font-size: clamp(28px, 5vw, 38px);
+  color: #172b4d;
+  margin: 12px 0;
+}
+
+.intro p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.calculator-card {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(30, 50, 80, 0.06);
+}
+
+.form-heading {
+  margin-bottom: 25px;
+}
+
+.form-heading h2 {
+  font-size: 20px;
+  color: #172b4d;
+  margin: 0 0 6px;
+}
+
+.form-heading span,
+.input-group label {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.input-group input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9e1ec;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.1);
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+.calculate-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #155eef;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.calculate-button:hover {
+  background: #1048bd;
+}
+
+.result-section {
+  margin-top: 28px;
+  border: 1px solid #dce8ff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.emi-result {
+  text-align: center;
+  padding: 24px 15px;
+  background: #eef4ff;
+}
+
+.emi-result span {
+  color: #475569;
+  font-size: 14px;
+}
+
+.emi-result h2 {
+  color: #155eef;
+  font-size: 30px;
+  margin: 10px 0 0;
+}
+
+.result-details {
+  padding: 18px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.result-item strong {
+  color: #172b4d;
+  text-align: right;
+}
+
+.disclaimer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .page-container {
+    padding: 0 16px;
+  }
+
+  .page-header {
+    height: 65px;
+  }
+
+  .header-label {
+    font-size: 9px;
+  }
+
+  .calculator-section {
+    margin: 40px auto;
+  }
+
+  .calculator-card {
+    padding: 22px 18px;
+  }
+
+  .result-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .result-item strong {
+    text-align: left;
+  }
+}
+
+.breakdown-section {
+  padding: 20px 18px;
+  border-top: 1px solid #e5eaf1;
+}
+
+.breakdown-section h3 {
+  margin: 0 0 18px;
+  color: #172b4d;
+  font-size: 16px;
+}
+
+.breakdown-bar {
+  display: flex;
+  height: 12px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e5eaf1;
+}
+
+.principal-bar {
+  background: #155eef;
+  transition: width 0.3s ease;
+}
+
+.interest-bar {
+  background: #f59e0b;
+  transition: width 0.3s ease;
+}
+
+.breakdown-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.breakdown-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.breakdown-legend strong {
+  margin-left: auto;
+  color: #172b4d;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.principal-dot {
+  background: #155eef;
+}
+
+.interest-dot {
+  background: #f59e0b;
+}
+
+.reset-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px;
+  background: white;
+  border: 1px solid #155eef;
+  color: #155eef;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background: #eef4ff;
+}
