@@ -3,6 +3,10 @@
 
 A responsive Loan EMI Calculator built using React and Vite as part of the Credit Samadhaan Frontend Developer Assessment.
 
+## Live Repository
+
+https://github.com/Praveendane/emi-calculator
+
 ## Features
 
 - Calculate monthly loan EMI.
@@ -12,35 +16,49 @@ A responsive Loan EMI Calculator built using React and Vite as part of the Credi
 - Supports zero-interest calculations.
 - Visual principal and interest breakdown.
 - Reset calculator functionality.
-- Responsive user interface.
+- Responsive user interface for desktop and mobile.
 - Indian Rupee currency formatting.
 
 ## Technologies Used
 
 - React.js
-- JavaScript
+- JavaScript (ES6+)
 - CSS3
 - Vite
+- Git and GitHub
 
 ## EMI Calculation Formula
+
+For loans with interest:
 
 EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
 
 Where:
 
 - P = Principal loan amount
-- R = Monthly interest rate
+- R = Monthly interest rate (Annual rate / 12 / 100)
 - N = Total number of monthly instalments
 
-For zero interest:
+For zero-interest loans:
 
 EMI = Principal / Number of Months
 
-## Installation
+## Project Structure
+
+src/
+├── components/
+│   ├── EMICalculator.jsx
+│   └── EMICalculator.css
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+## Installation and Setup
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/Praveendane/emi-calculator.git
 
 2. Navigate to the project directory:
 
@@ -58,8 +76,17 @@ EMI = Principal / Number of Months
 
 ## Testing
 
-Tested loan calculations with different loan amounts, interest rates and tenures, including zero-interest calculations and invalid inputs.
+Tested with different loan amounts, interest rates and tenures, including:
+
+- Standard interest calculations.
+- Zero-interest calculations.
+- Invalid and empty input values.
+- Input changes after calculation.
+- Reset functionality.
+- Principal and interest breakdown.
 
 ## Author
 
 Praveen Dane
+
+GitHub: https://github.com/Praveendane
